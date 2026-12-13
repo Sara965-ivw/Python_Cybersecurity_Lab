@@ -1,0 +1,23 @@
+{
+  "baseline": [
+    {"process": "sensor-agent", "connected": true},
+    {"process": "sensor-agent", "connected": true},
+    {"process": "local-editor", "connected": false},
+    {"process": "local-editor", "connected": false}
+  ],
+  "observations": [
+    {"process": "sensor-agent", "connected": true},
+    {"process": "local-editor", "connected": true},
+    {"process": "unknown-demo", "connected": true}
+  ],
+  "packets": [
+    {"src": "192.0.2.10", "dst": "192.0.2.20", "bytes": 120},
+    {"src": "192.0.2.20", "dst": "192.0.2.10", "bytes": 350},
+    {"src": "192.0.2.10", "dst": "192.0.2.20", "bytes": 80}
+  ],
+  "events": [
+    {"event_id": 4625, "account": "demo-user"},
+    {"event_id": 4625, "account": "demo-user"},
+    {"event_id": 4624, "account": "demo-user"}
+  ]
+}

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.pcap
+*.pcapng
+*.cap
+*.pst
+*.docx
+*.pem
+*.key
