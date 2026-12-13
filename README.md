@@ -39,15 +39,7 @@ python3 -m unittest discover -s tests -v
 
 The program makes no network connections and uses no real credentials, packet captures or host logs. The decoy demonstration modifies only a temporary synthetic file that is automatically removed.
 
-## Reproducibility and limitations
 
-The included dataset is synthetic, not evidence of a real deployment. The tests check expected outputs on small fixtures; they do not establish detection accuracy, real-world generalization, or suitability for production. IP-pair aggregation is not five-tuple flow tracking. The behavioral baseline is illustrative, and a hash check detects content changes but not read-only access.
-
-See [lab concept mapping](docs/lab-concepts.md) for the scope of the original assignment and the distinction between implemented and documented concepts. See [example output](docs/example-output.json) for the result of the included fixture.
-
-## Related research
-
-[IoT-IDS — Beyond Benchmark Accuracy](https://github.com/Sara965-ivw/IoT-IDS): a separate research project examining evaluation of intrusion detection in IoT networks. No experimental integration between the repositories is claimed.
 
 ## Responsible use
 
